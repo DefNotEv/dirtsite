@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
+@import "tailwindcss";
+
+/* DIRT @ Purdue – custom theme (dark, motorsport). */
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-display: "Bebas Neue", "Impact", sans-serif;
+  --color-dirt-black: #0a0a0a;
+  --color-dirt-charcoal: #141414;
+  --color-dirt-muted: #1a1a1a;
+  --color-dirt-accent: #e63946;
+  --color-dirt-gold: #d4af37;
+  --color-dirt-white: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-dirt-black);
+  color: var(--color-dirt-white);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Smooth scroll container for GSAP ScrollTrigger */
+#root {
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
